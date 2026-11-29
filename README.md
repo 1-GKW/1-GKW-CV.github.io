@@ -7,8 +7,8 @@
 ## 更新个人资料
 
 1. 在 GitHub 中打开对应的 HTML 文件，点击铅笔图标编辑。中英文内容分别维护。
-2. 修改页面顶部的姓名和简介，再在相应的 `section` 中填写研究方向、教育经历、论文、会议、专利、项目、获奖和联系方式。修改姓名时同步更新 `<title>` 和页面描述。
-3. 如需头像，将照片上传为 `assets/avatar.jpg`。在英文页把 `<div class="avatar" aria-hidden="true">GK</div>` 替换为 `<div class="avatar"><img src="assets/avatar.jpg" alt="Portrait of Gao Kewei"></div>`。中文页用 `../assets/avatar.jpg`，并填写中文替代文字。
+2. 在相应的 `section` 中更新个人简介、研究方向、教育经历、期刊论文、会议记录、获奖或联系方式。论文标题链接到 DOI，会议记录按年份排列。修改姓名时同步更新 `<title>` 和页面描述。
+3. 更换头像时，用新的照片替换 `assets/avatar.jpg`。如果照片比例有变化，同步修改两个首页中头像的 `width` 和 `height`。
 4. 提交到 `main`。GitHub Pages 的发布来源为 `Deploy from a branch`，分支为 `main`，目录为 `/ (root)`。
 
 页面结构参考 [yangcv](https://github.com/Y-a-n-g-Y-a-n-g/yangcv)。

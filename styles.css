@@ -84,22 +84,11 @@ p {
 }
 
 .avatar {
-  display: grid;
-  aspect-ratio: 1;
-  place-items: center;
-  overflow: hidden;
-  border: 1px solid var(--border);
-  border-radius: 0.75rem;
-  background: linear-gradient(135deg, #e7d8c9, #f5efe6);
-  color: var(--accent-strong);
-  font: 2.5rem var(--serif);
-}
-
-.avatar img {
   display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
 }
 
 .hero-title,
@@ -187,6 +176,47 @@ p {
   overflow-wrap: anywhere;
 }
 
+.education-list,
+.record-list {
+  margin: 0.75rem 0 0;
+  padding-inline-start: 1.65rem;
+}
+
+.education-list > li + li,
+.record-list > li + li {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+
+.record-list > li::marker {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.record-title {
+  font-weight: 600;
+}
+
+h2 + .record-title {
+  margin-top: 0.35rem;
+}
+
+.record-meta {
+  margin-top: 0.15rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.record-year {
+  margin: 1.25rem 0 0;
+  font: 700 1.15rem/1.2 var(--serif);
+}
+
+.record-list > li {
+  scroll-margin-top: 1rem;
+}
+
 .footer {
   margin-top: 1.5rem;
   text-align: right;
@@ -227,7 +257,6 @@ p {
   }
 
   .avatar {
-    width: 5rem;
-    font-size: 1.7rem;
+    width: 6.5rem;
   }
 }
