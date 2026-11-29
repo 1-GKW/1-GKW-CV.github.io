@@ -76,8 +76,8 @@ p {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(8rem, 11rem) minmax(0, 1fr);
-  align-items: center;
+  grid-template-columns: clamp(8rem, 20vw, 14rem) minmax(0, 1fr);
+  align-items: start;
   gap: clamp(1rem, 4vw, 2.25rem);
   padding: clamp(1rem, 4vw, 2rem);
   box-shadow: 0 12px 30px rgb(34 24 12 / 10%);
@@ -256,7 +256,8 @@ h2 + .record-title {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .avatar {
+  .hero-portrait {
     width: 6.5rem;
+    max-width: 100%;
   }
 }
