@@ -99,6 +99,16 @@ p {
 
 .hero-title {
   font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.hero-affiliation {
+  color: var(--muted);
+}
+
+.hero-summary {
+  margin-top: 1.25rem;
+  font-size: 1.05rem;
 }
 
 .hero-actions {
@@ -106,6 +116,34 @@ p {
   flex-wrap: wrap;
   gap: 0.75rem;
   margin-top: 1rem;
+}
+
+.hero-interests {
+  margin-top: 1.125rem;
+}
+
+.hero-interests h2 {
+  color: var(--muted);
+  font: 600 0.875rem/1.4 var(--sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hero-interests ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.55rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hero-interests li {
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  font-size: 0.875rem;
 }
 
 .button {
