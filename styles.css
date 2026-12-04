@@ -341,50 +341,69 @@ h2 + .record-title {
   }
 }
 
-/* Compact homepage lists; native details keep the toggle keyboard accessible. */
-.section-disclosure {
-  margin-top: 0.75rem;
+.section--conference-toggle {
+  position: relative;
 }
 
-.section-disclosure > summary {
+.section--conference-toggle > h2 {
+  padding-right: 6.25rem;
+}
+
+.section--conference-toggle .section-disclosure {
+  margin-top: 0;
+}
+
+.section--conference-toggle .section-disclosure[open] {
+  margin-top: 1rem;
+}
+
+.section--conference-toggle .section-disclosure > summary {
+  position: absolute;
+  top: clamp(1rem, 3vw, 1.625rem);
+  right: clamp(1rem, 3vw, 1.625rem);
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  padding: 0.45rem 0.9rem;
-  border: 1px solid var(--accent);
+  gap: 0.35rem;
+  padding: 0.25rem 0.7rem;
+  border: 1px solid var(--border);
   border-radius: 999px;
-  color: var(--accent-strong);
-  font-weight: 600;
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.3;
+  text-transform: uppercase;
   cursor: pointer;
   list-style: none;
 }
 
-.section-disclosure > summary::-webkit-details-marker {
+.section--conference-toggle .section-disclosure > summary::-webkit-details-marker {
   display: none;
 }
 
-.section-disclosure > summary::before {
-  content: "▸";
+.section--conference-toggle .section-disclosure > summary::before {
+  content: "⌄";
+  font-size: 1.1rem;
+  line-height: 0.8;
 }
 
-.section-disclosure[open] > summary::before {
-  content: "▾";
+.section--conference-toggle .section-disclosure[open] > summary::before {
+  content: "⌃";
 }
 
-.section-disclosure > summary:hover {
+.section--conference-toggle .section-disclosure > summary:hover {
   background: var(--accent-soft);
+  color: var(--accent-strong);
 }
 
-.section-disclosure > summary:focus-visible {
+.section--conference-toggle .section-disclosure > summary:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
 
-.section-disclosure .hide-label,
-.section-disclosure[open] .show-label {
+.section--conference-toggle .section-disclosure .hide-label,
+.section--conference-toggle .section-disclosure[open] .show-label {
   display: none;
 }
 
-.section-disclosure[open] .hide-label {
+.section--conference-toggle .section-disclosure[open] .hide-label {
   display: inline;
 }
