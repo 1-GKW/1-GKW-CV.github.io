@@ -340,3 +340,51 @@ h2 + .record-title {
     gap: 0.25rem;
   }
 }
+
+/* Compact homepage lists; native details keep the toggle keyboard accessible. */
+.section-disclosure {
+  margin-top: 0.75rem;
+}
+
+.section-disclosure > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  color: var(--accent-strong);
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.section-disclosure > summary::-webkit-details-marker {
+  display: none;
+}
+
+.section-disclosure > summary::before {
+  content: "▸";
+}
+
+.section-disclosure[open] > summary::before {
+  content: "▾";
+}
+
+.section-disclosure > summary:hover {
+  background: var(--accent-soft);
+}
+
+.section-disclosure > summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.section-disclosure .hide-label,
+.section-disclosure[open] .show-label {
+  display: none;
+}
+
+.section-disclosure[open] .hide-label {
+  display: inline;
+}
