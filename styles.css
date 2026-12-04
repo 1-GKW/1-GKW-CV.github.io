@@ -363,7 +363,8 @@ h2 + .record-title {
   right: clamp(1rem, 3vw, 1.625rem);
   display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
+  justify-content: center;
+  min-width: 5.75rem;
   padding: 0.25rem 0.7rem;
   border: 1px solid var(--border);
   border-radius: 999px;
@@ -377,16 +378,6 @@ h2 + .record-title {
 
 .section--conference-toggle .section-disclosure > summary::-webkit-details-marker {
   display: none;
-}
-
-.section--conference-toggle .section-disclosure > summary::before {
-  content: "⌄";
-  font-size: 1.1rem;
-  line-height: 0.8;
-}
-
-.section--conference-toggle .section-disclosure[open] > summary::before {
-  content: "⌃";
 }
 
 .section--conference-toggle .section-disclosure > summary:hover {
